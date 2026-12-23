@@ -1,0 +1,4 @@
+.direnv/
+.spago/
+.spec-results
+output/

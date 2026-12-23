@@ -1,0 +1,28 @@
+package:
+  name: query-cache
+  description: Normalized, lens-driven query cache with staleness, fiber cancellation, optimistic rollback, and LRU eviction
+  dependencies:
+    - aff
+    - datetime
+    - effect
+    - either
+    - foldable-traversable
+    - maybe
+    - now
+    - ordered-collections
+    - prelude
+    - profunctor-lenses
+    - tuples
+    - yoga-json
+  test:
+    main: Test.Main
+    dependencies:
+      - console
+      - exceptions
+      - spec
+      - spec-node
+
+workspace:
+  packageSet:
+    registry: 61.3.0
+  extraPackages: {}
